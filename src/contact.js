@@ -8,7 +8,7 @@ export function initContact() {
     e.preventDefault();
 
     emailjs
-      .sendForm("service_7f9bpu9", "template_5g9062p", form, {
+      .sendForm("service_7f9bpu9", "template_v03ukjd", form, {
         publicKey: "iwJZ1mVr2B6zCedUk",
       })
       .then(() => {
