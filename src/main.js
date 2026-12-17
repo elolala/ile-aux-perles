@@ -4,16 +4,24 @@ import { createIcons, Volume2, VolumeX, Sun, Moon } from "lucide";
 
 createIcons({ icons: { Volume2, VolumeX, Sun, Moon } });
 
-const btnSon = document.querySelector("#btn-son");
 const btnTheme = document.querySelector("#btn-theme");
-
+const btnSon = document.querySelector("#btn-son");
+const musique = document.querySelector("#musique");
 let sonActif = false;
 
 btnSon.addEventListener("click", () => {
   sonActif = !sonActif;
+
+  if (sonActif) {
+    musique.play();
+  } else {
+    musique.pause();
+  }
+
   btnSon.querySelector(".icone-son-actif").classList.toggle("hidden", !sonActif);
   btnSon.querySelector(".icone-son-coupe").classList.toggle("hidden", sonActif);
 });
+
 
 let themeClair = false;
 

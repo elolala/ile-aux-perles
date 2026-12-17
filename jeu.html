@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,51 @@
     <link rel="stylesheet" href="/src/style.css" />
 
 </head>
-<body>
-    
+
+<body class="min-h-screen flex flex-col">
+
+    <header class="navbar bg-base-100 shadow-md px-4 md:px-8">
+        <div class="navbar-start">
+            <a href="./index.html" class="flex items-center gap-2">
+                <img src="./src/assets/images/logo_jeu.png" alt="Logo L'Île aux Perles" class="h-10 w-16" />
+                <span class="text-xl font-bold">L'Île aux Perles</span>
+            </a>
+        </div>
+
+        <div class="navbar-center hidden md:flex">
+            <ul class="menu menu-horizontal gap-1">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./jeu.html" class="active">Le jeu</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="navbar-end gap-2">
+            <button id="btn-son" class="btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+                <i data-lucide="volume-2" class="icone-son-actif"></i>
+                <i data-lucide="volume-x" class="icone-son-coupe hidden"></i>
+            </button>
+            <button id="btn-theme" class="btn btn-ghost btn-circle" aria-label="Changer de thème">
+                <i data-lucide="sun" class="icone-theme-clair"></i>
+                <i data-lucide="moon" class="icone-theme-sombre hidden"></i>
+            </button>
+        </div>
+    </header>
+    <main class="flex-1 container mx-auto px-4 py-8">
+        <!-- contenu propre à chaque page -->
+    </main>
+
+    <footer class="footer footer-center bg-base-200 text-base-content p-6">
+        <aside>
+            <p class="font-semibold">Projet étudiant réalisé par Élodie Lajeunesse.</p>
+            <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+            <p>Non affilié aux titulaires des droits.</p>
+        </aside>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+    <audio id="musique" src="/src/assets/audio/island_beach.mp3" loop></audio>
+
 </body>
+
 </html>
