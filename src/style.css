@@ -1,9 +1,10 @@
 @import "tailwindcss";
 @import "@fontsource/fredoka";
 
-@plugin "daisyui"{
-  themes: retro --default, sunset --prefersdark;
+@plugin "daisyui" {
+  themes: retro --default, sunset;
 }
+
 
 @theme {
   --font-sans: "fredoka", sans-serif;

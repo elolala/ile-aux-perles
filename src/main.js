@@ -1,5 +1,10 @@
 import "./style.css"
-import { gsapAnimations } from "./gsap.js"
+import { animationsAccueil } from "./gsap.js";
+
+if (document.querySelector("#lancement")) {
+  animationsAccueil();
+}
+
 import { createIcons, Volume2, VolumeX, Sun, Moon } from "lucide";
 
 createIcons({ icons: { Volume2, VolumeX, Sun, Moon } });
@@ -23,7 +28,7 @@ btnSon.addEventListener("click", () => {
 });
 
 
-let themeClair = false;
+let themeClair = true;
 
 btnTheme.addEventListener("click", () => {
   themeClair = !themeClair;
