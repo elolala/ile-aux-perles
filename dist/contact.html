@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — L'Île aux Perles</title>
+
+  <script type="module" crossorigin src="./assets/contact-DTFLwhwI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-CJlO3O1H.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CFW1gAyI.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <header class="navbar bg-base-100 shadow-md px-4 md:px-8">
+        <div class="navbar-start">
+            <a href="./index.html" class="flex items-center gap-2">
+                <img src="./assets/logo_jeu-BD_1Ys_7.png" alt="Logo L'Île aux Perles" class="h-10 w-16" />
+                <span class="text-xl font-bold">L'Île aux Perles</span>
+            </a>
+        </div>
+
+        <div class="navbar-center hidden md:flex">
+            <ul class="menu menu-horizontal gap-1">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./jeu.html">Le jeu</a></li>
+                <li><a href="./contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="navbar-end gap-2">
+            <button id="btn-son" class="btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+                <i data-lucide="volume-2" class="icone-son-actif"></i>
+                <i data-lucide="volume-x" class="icone-son-coupe hidden"></i>
+            </button>
+            <button id="btn-theme" class="btn btn-ghost btn-circle" aria-label="Changer de thème">
+                <i data-lucide="sun" class="icone-theme-clair"></i>
+                <i data-lucide="moon" class="icone-theme-sombre hidden"></i>
+            </button>
+        </div>
+    </header>
+    <main class="flex-1 container mx-auto px-4 py-8">
+        <section class="container mx-auto px-4 py-12 max-w-xl">
+
+            <h1 class="text-4xl font-bold text-center mb-4">Contact</h1>
+            <p class="text-center mb-10">
+                Une question sur L'Île aux Perles ? Écrivez-nous, on vous répondra.
+            </p>
+
+            <form id="formulaire-contact" class="card bg-base-200 p-6 gap-4">
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre nom</span>
+                    <input type="text" name="nom" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre courriel</span>
+                    <input type="email" name="email" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre message</span>
+                    <textarea name="message" class="textarea textarea-bordered w-full h-32" required></textarea>
+                </label>
+
+                <button type="submit" class="btn btn-primary w-full">Envoyer</button>
+
+                <p id="message-statut" class="text-center hidden"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer footer-center bg-base-200 text-base-content p-6">
+        <aside>
+            <p class="font-semibold">Projet étudiant réalisé par Élodie Lajeunesse.</p>
+            <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+            <p>Non affilié aux titulaires des droits.</p>
+        </aside>
+    </footer>
+
+    <audio id="musique" src="./assets/island_beach-BhlYJrpa.mp3" loop></audio>
+
+</body>
+
+</html>

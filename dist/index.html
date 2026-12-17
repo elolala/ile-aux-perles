@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil — L'Île aux Perles</title>
+
+  <script type="module" crossorigin src="./assets/main-DTFLwhwI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-CJlO3O1H.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CFW1gAyI.css">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <header class="navbar bg-base-100 shadow-md px-4 md:px-8">
+        <div class="navbar-start">
+            <a href="./index.html" class="flex items-center gap-2">
+                <img src="./assets/logo_jeu-BD_1Ys_7.png" alt="Logo L'Île aux Perles" class="h-10 w-16" />
+                <span class="text-xl font-bold">L'Île aux Perles</span>
+            </a>
+        </div>
+
+        <div class="navbar-center hidden md:flex">
+            <ul class="menu menu-horizontal gap-1">
+                <li><a href="./index.html" class="active">Accueil</a></li>
+                <li><a href="./jeu.html">Le jeu</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="navbar-end gap-2">
+            <button id="btn-son" class="btn btn-ghost btn-circle" aria-label="Activer ou couper le son">
+                <i data-lucide="volume-2" class="icone-son-actif"></i>
+                <i data-lucide="volume-x" class="icone-son-coupe hidden"></i>
+            </button>
+            <button id="btn-theme" class="btn btn-ghost btn-circle" aria-label="Changer de thème">
+                <i data-lucide="sun" class="icone-theme-clair"></i>
+                <i data-lucide="moon" class="icone-theme-sombre hidden"></i>
+            </button>
+        </div>
+    </header>
+    <main class="flex-1 container mx-auto px-4 py-8">
+        <section class="hero min-h-[70vh] bg-base-200">
+            <div class="hero-content text-center">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl font-bold">L'Île aux Perles</h1>
+                    <p class="py-6">
+                        Explorez les plages, plongez sous les vagues et récoltez les perles
+                        cachées de l'île. Un jeu d'aventure relaxant, à votre rythme.
+                    </p>
+                    <a href="./jeu.html" class="btn btn-primary btn-lg">Découvrir le jeu</a>
+                </div>
+            </div>
+        </section>
+        <section id="lancement" class="container mx-auto px-4 py-16">
+  <h2 class="text-3xl font-bold text-center mb-10">Lancement</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="card bg-base-200">
+      <div class="card-body">
+        <h3 class="card-title">Date de sortie</h3>
+        <p>À venir — 2027</p>
+      </div>
+    </div>
+
+    <div class="card bg-base-200">
+      <div class="card-body">
+        <h3 class="card-title">Plateformes</h3>
+        <p>Navigateur web (PC et mobile)</p>
+      </div>
+    </div>
+
+    <div class="card bg-base-200">
+      <div class="card-body">
+        <h3 class="card-title">Jouer maintenant</h3>
+        <p>Le jeu est jouable directement dans la page du jeu.</p>
+        <a href="./jeu.html" class="btn btn-primary btn-sm mt-2">Vers le jeu</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    </main>
+
+    <footer class="footer footer-center bg-base-200 text-base-content p-6">
+        <aside>
+            <p class="font-semibold">Projet étudiant réalisé par Élodie Lajeunesse.</p>
+            <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+            <p>Non affilié aux titulaires des droits.</p>
+        </aside>
+    </footer>
+
+    <audio id="musique" src="./assets/island_beach-BhlYJrpa.mp3" loop></audio>
+
+</body>
+
+</html>

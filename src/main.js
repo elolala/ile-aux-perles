@@ -1,4 +1,10 @@
 import "./style.css"
+import { initContact } from "./contact.js";
+
+if (document.querySelector("#formulaire-contact")) {
+  initContact();
+}
+
 import { initGalerie } from "./galerie.js";
 
 if (document.querySelector("#galerie")) {

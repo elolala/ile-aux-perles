@@ -39,7 +39,38 @@
         </div>
     </header>
     <main class="flex-1 container mx-auto px-4 py-8">
-        <!-- contenu propre à chaque page -->
+        <section class="container mx-auto px-4 py-12 max-w-xl">
+
+            <h1 class="text-4xl font-bold text-center mb-4">Contact</h1>
+            <p class="text-center mb-10">
+                Une question sur L'Île aux Perles ? Écrivez-nous, on vous répondra.
+            </p>
+
+            <form id="formulaire-contact" class="card bg-base-200 p-6 gap-4">
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre nom</span>
+                    <input type="text" name="nom" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre courriel</span>
+                    <input type="email" name="email" class="input input-bordered w-full" required />
+                </label>
+
+                <label class="form-control w-full">
+                    <span class="label-text mb-2">Votre message</span>
+                    <textarea name="message" class="textarea textarea-bordered w-full h-32" required></textarea>
+                </label>
+
+                <button type="submit" class="btn btn-primary w-full">Envoyer</button>
+
+                <p id="message-statut" class="text-center hidden"></p>
+
+            </form>
+
+        </section>
+
     </main>
 
     <footer class="footer footer-center bg-base-200 text-base-content p-6">
