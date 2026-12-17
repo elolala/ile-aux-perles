@@ -39,30 +39,41 @@
         </div>
     </header>
     <main class="flex-1 container mx-auto px-4 py-8">
-        <section class="hero min-h-[70vh] bg-base-200">
-            <div class="hero-content text-center">
-                <div class="max-w-2xl">
-                    <h1 class="text-5xl font-bold">L'Île aux Perles</h1>
-                    <svg id="trait-svg" width="300" height="20" viewBox="0 0 300 20" class="text-primary mx-auto block">
-                        <path d="M10 12 Q 80 2, 150 12 T 290 12" fill="none" stroke="currentColor" stroke-width="4"
-                            stroke-linecap="round" />
-                    </svg>
+        <section class="hero min-h-[70vh] relative overflow-hidden">
 
-                    <p class="py-6">
-                        Explorez les plages, plongez sous les vagues et récoltez les perles
-                        cachées de l'île. Un jeu d'aventure relaxant, à votre rythme.
-                    </p>
-                    <div class="flex gap-4 justify-center mt-4 flex-wrap">
-                        <a href="./jeu.html" class="btn btn-primary btn-lg">Découvrir le jeu</a>
-                        <a href="https://elolaj.itch.io/pearl-cove" class="btn btn-secondary btn-lg" target="_blank"
-                            rel="noopener">
-                            Jouer sur itch.io
-                        </a>
-                        <a href="#lancement" class="btn btn-outline btn-lg">En savoir plus</a>
-                    </div>
+    <video class="absolute inset-0 w-full h-full object-cover" muted autoplay playsinline loop
+      poster="./src/assets/images/jeu-plage.webp">
+      <source src="./src/assets/videos/trailer.mp4" type="video/mp4" />
+    </video>
 
-                </div>
-        </section>
+    <div class="absolute inset-0 bg-black/65"></div>
+
+    <div class="hero-content text-center relative z-10">
+      <div class="max-w-2xl">
+
+        <h1 class="text-5xl font-bold mb-2 text-white">L'Île aux Perles</h1>
+
+        <svg id="trait-svg" width="300" height="20" viewBox="0 0 300 20" class="text-pink-300 mx-auto block">
+          <path d="M10 12 Q 80 2, 150 12 T 290 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+        </svg>
+
+        <p class="py-6 text-white">
+          Explorez les plages, plongez sous les vagues et récoltez les perles
+          cachées de l'île. Un jeu d'aventure relaxant, à votre rythme.
+        </p>
+
+        <div class="flex gap-4 justify-center mt-4 flex-wrap">
+          <a href="./jeu.html" class="btn btn-primary btn-lg">Découvrir le jeu</a>
+          <a href="https://elolala.itch.io/perle-cove" class="btn btn-secondary btn-lg" target="_blank" rel="noopener">
+            Jouer sur itch.io
+          </a>
+          <a href="#lancement" class="btn btn-outline btn-lg">En savoir plus</a>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
         <section id="lancement" class="container mx-auto px-4 py-16">
             <h2 class="text-3xl font-bold text-center mb-10">Lancement</h2>
 
