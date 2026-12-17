@@ -1,4 +1,10 @@
 import "./style.css"
+import { initGalerie } from "./galerie.js";
+
+if (document.querySelector("#galerie")) {
+  initGalerie();
+}
+
 import { animationsAccueil } from "./gsap.js";
 
 if (document.querySelector("#lancement")) {
