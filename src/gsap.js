@@ -4,9 +4,7 @@ import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
-// ---------- ACCUEIL ----------
 export function animationsAccueil() {
-  // 1. TIMELINE — tout s'enchaîne sous un seul objet
   const tl = gsap.timeline();
 
   tl.from("header", { y: -80, opacity: 0, duration: 0.8, ease: "power2.out" })
@@ -14,7 +12,6 @@ export function animationsAccueil() {
     .from("main p", { y: 20, opacity: 0, duration: 0.6 }, "-=0.5")
     .from(".hero .btn", { scale: 0.8, opacity: 0, duration: 0.5 }, "-=0.3");
 
-  // Flottement continu du titre
   gsap.to("h1", {
     y: 10,
     rotation: 2,
@@ -24,7 +21,6 @@ export function animationsAccueil() {
     ease: "sine.inOut",
   });
 
-  // 2. SCROLLTRIGGER — les cartes apparaissent au défilement
   gsap.from("#lancement .card", {
     y: 60,
     opacity: 0,
@@ -36,7 +32,6 @@ export function animationsAccueil() {
     },
   });
 
-  // Deuxième déclenchement : le titre de section grossit à l'entrée
   gsap.from("#lancement h2", {
     scale: 0.8,
     opacity: 0,
@@ -47,7 +42,6 @@ export function animationsAccueil() {
     },
   });
 
-  // 3. DÉFILEMENT DOUX — ScrollToPlugin
   const lienLancement = document.querySelector('a[href="#lancement"]');
   if (lienLancement) {
     lienLancement.addEventListener("click", (e) => {
@@ -56,7 +50,6 @@ export function animationsAccueil() {
     });
   }
 
-  // 4. ANIMATION SVG — le trait du logo se dessine
   const chemin = document.querySelector("#trait-svg path");
   if (chemin) {
     const longueur = chemin.getTotalLength();
@@ -70,7 +63,6 @@ export function animationsAccueil() {
   }
 }
 
-// ---------- JEU ----------
 export function animationsJeu() {
   const tl = gsap.timeline();
 
@@ -108,7 +100,6 @@ export function animationsJeu() {
   });
 }
 
-// ---------- CONTACT ----------
 export function animationsContact() {
   const tl = gsap.timeline();
 
