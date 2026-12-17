@@ -54,6 +54,14 @@ btnTheme.addEventListener("click", () => {
     btnTheme.querySelector(".icone-theme-sombre").classList.toggle("hidden", themeClair);
 });
 
+const sonClic = new Audio("/src/assets/audio/click.mp3");
+
+document.querySelectorAll("button, a").forEach((el) => {
+  el.addEventListener("click", () => {
+    sonClic.currentTime = 0;
+    sonClic.play();
+  });
+});
 
 
 gsapAnimations()
